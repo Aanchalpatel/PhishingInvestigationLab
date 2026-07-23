@@ -1,0 +1,23 @@
+Return-Path: <newsletter@example-corp.com>
+Received: from mail.example-corp.com (mail.example-corp.com [198.51.100.20])
+	by mx.example-corp.com with ESMTPS id 9d1e7f44
+	for <j.smith@example-corp.com>; Thu, 23 Jul 2026 09:00:00 -0500
+Authentication-Results: mx.example-corp.com;
+	spf=pass smtp.mailfrom=example-corp.com;
+	dkim=pass header.d=example-corp.com;
+	dmarc=pass (p=reject sp=reject dis=none) header.from=example-corp.com
+From: "Example Corp Newsletter" <newsletter@example-corp.com>
+Reply-To: newsletter@example-corp.com
+To: j.smith@example-corp.com
+Subject: This week at Example Corp
+Date: Thu, 23 Jul 2026 09:00:00 -0500
+Message-ID: <weekly-2026-07-23@example-corp.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hi team,
+
+Here is this week's roundup of updates from Example Corp. Read the full
+post on our blog: hxxps://blog.example-corp[.]com/weekly-roundup
+
+Thanks,
+Example Corp Comms

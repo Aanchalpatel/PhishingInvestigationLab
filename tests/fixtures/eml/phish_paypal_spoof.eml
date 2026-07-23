@@ -1,0 +1,27 @@
+Return-Path: <bounce@secure-paypa1-verify.tk>
+Received: from mail.secure-paypa1-verify.tk (unknown [203.0.113.55])
+	by mx.example-corp.com with ESMTPS id 7f3a9c2b
+	for <j.smith@example-corp.com>; Thu, 23 Jul 2026 14:02:11 -0500
+Authentication-Results: mx.example-corp.com;
+	spf=fail (sender IP is 203.0.113.55) smtp.mailfrom=secure-paypa1-verify.tk;
+	dkim=fail (signature did not verify) header.d=secure-paypa1-verify.tk;
+	dmarc=fail (p=reject sp=reject dis=none) header.from=paypal.com
+From: "PayPal Security" <no-reply@secure-paypa1-verify.tk>
+Reply-To: recovery-support@mail-response-center.tk
+To: j.smith@example-corp.com
+Subject: Urgent: Your account has been limited
+Date: Thu, 23 Jul 2026 14:02:05 -0500
+Message-ID: <a1b2c3d4-fake@secure-paypa1-verify.tk>
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We noticed unusual activity on your account. Your access has been
+limited until you verify your identity.
+
+Verify now: hxxps://paypa1-secure-login[.]tk/verify?id=8842
+
+If you do not verify within 24 hours your account will be permanently
+suspended.
+
+PayPal Security Team
